@@ -136,6 +136,16 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "BATTERY DRIVE",
+        "description": "BATTERY DRIVE — battery drive, orange-and-black warning\nAn orange-and-black seven-segment battery console; tap \"internal\" / \"external\" to switch to blue. A new blue interface has now been added, for removing the startup animation.\n\"Internal\" and \"external\" are used to tell them apart, and the buttons are deliberately not very easy to tap, to prevent accidental touches\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro\nTo see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "BATTERY DRIVE",
+        "description": "BATTERY DRIVE — バッテリードライブ、オレンジと黒の警告色\nオレンジと黒の7セグメント表示のバッテリーコンソールです。「内部」「外部」をタップすると青に切り替わります。起動アニメーションをなくすための青い画面を新たに追加しました。\n「内部」と「外部」で区別しており、誤タップを防ぐため、ボタンはあえて押しにくくしています。\n現在、Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Proに対応しています。\n動きや常時表示(AOD)、使い方は小紅書（RedNote）@叫我Brin就好 をご覧ください。"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
